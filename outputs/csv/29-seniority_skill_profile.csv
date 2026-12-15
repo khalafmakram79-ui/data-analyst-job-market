@@ -1,0 +1,26 @@
+seniority,skill,postings
+Intern,Statistics,3
+Intern,Dashboards,3
+Intern,Stakeholders,2
+Intern,Python,2
+Intern,Data visualization,2
+Junior,Excel,88
+Junior,Statistics,70
+Junior,SQL,69
+Junior,SAS,48
+Junior,ETL,45
+Lead / Manager,SQL,59
+Lead / Manager,Tableau,38
+Lead / Manager,Stakeholders,36
+Lead / Manager,Data visualization,36
+Lead / Manager,Statistics,35
+Mid-level,SQL,957
+Mid-level,Excel,654
+Mid-level,Statistics,536
+Mid-level,Stakeholders,431
+Mid-level,Python,415
+Senior,SQL,277
+Senior,Statistics,194
+Senior,Python,169
+Senior,Tableau,163
+Senior,Excel,137

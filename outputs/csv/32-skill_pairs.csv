@@ -1,0 +1,31 @@
+skill_a,skill_b,postings
+SQL,Statistics,616
+Excel,SQL,610
+Python,SQL,547
+SQL,Tableau,515
+Data visualization,SQL,417
+SQL,Stakeholders,408
+Dashboards,SQL,403
+Excel,Statistics,398
+Python,Statistics,370
+R,SQL,357
+Python,R,353
+Data visualization,Tableau,335
+R,Statistics,322
+Statistics,Tableau,313
+Python,Tableau,311
+Data visualization,Statistics,304
+ETL,SQL,302
+Dashboards,Tableau,296
+Excel,Tableau,291
+SAS,SQL,279
+Dashboards,Statistics,273
+Data visualization,Python,270
+Stakeholders,Tableau,258
+Dashboards,Data visualization,246
+Stakeholders,Statistics,242
+SAS,Statistics,241
+Dashboards,Excel,238
+Excel,Stakeholders,236
+Python,Stakeholders,234
+Dashboards,Stakeholders,229

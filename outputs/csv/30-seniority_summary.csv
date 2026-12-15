@@ -1,0 +1,6 @@
+seniority,postings,with_salary,avg_salary_mid_k,min_salary_mid_k,max_salary_mid_k
+Mid-level,1615,1614,71.7,33.5,150.0
+Senior,406,406,74.7,36.5,150.0
+Junior,125,125,65.7,33.5,150.0
+Lead / Manager,99,99,75.7,38.5,126.0
+Intern,8,8,81.1,36.0,150.0
